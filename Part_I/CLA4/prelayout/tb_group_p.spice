@@ -1,0 +1,30 @@
+* group propagate: all 16 combinations of P3..P0
+.include TSMC_180nm.txt
+.include group_p.spice
+
+vsupply VDD GND 1.8
+vp0 P0 GND pulse(0 1.8 1n 20p 20p 0.98n 2n)
+vp1 P1 GND pulse(0 1.8 2n 20p 20p 1.98n 4n)
+vp2 P2 GND pulse(0 1.8 4n 20p 20p 3.98n 8n)
+vp3 P3 GND pulse(0 1.8 8n 20p 20p 7.98n 16n)
+
+x1 P0 P1 P2 P3 PG1 PG2 PG3 VDD GND GROUP_P
+
+.control
+set hcopypscolor = 1
+* white page, black text and grid, darker trace colours so everything is visible
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = purple
+set color7 = brown
+set xbrushwidth = 2
+tran 1p 17n
+set curplottitle= Dhyey-Bhalala-2025102024-Q3-group_p
+plot v(P0) v(P1)+2 v(P2)+4 v(P3)+6 v(PG1)+8 v(PG2)+10 v(PG3)+12
+meas tran tpd_pg3 TRIG v(P0) VAL=0.9 RISE=8 TARG v(PG3) VAL=0.9 RISE=1
+.endc
+.end

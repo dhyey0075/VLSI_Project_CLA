@@ -1,0 +1,8 @@
+.include xor_tgp.spice
+.include and2.spice
+
+.subckt PG_BLOCK A B P G VDD GND
+x_xor A B P VDD GND XOR_TGP
+* and2 inputs wired as in the layout (B on the and2 A pin)
+x_and B A G VDD GND AND2
+.ends PG_BLOCK

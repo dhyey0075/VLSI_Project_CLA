@@ -1,0 +1,124 @@
+* SPICE3 file created from group_p.ext - technology: scmos
+
+.subckt group_p P0 P1 P2 P3 PG1 PG2 PG3 VDD GND
+M1000 a_9_103# P1 a_9_10# Gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.972p ps=4.68u
+M1001 a_9_103# P0 VDD VDD CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=11.016p ps=58.86u
+M1002 a_65_103# P2 VDD VDD CMOSP w=1.8u l=0.18u
++  ad=1.782p pd=9.18u as=0p ps=0u
+M1003 a_129_83# P0 VDD VDD CMOSP w=3.6u l=0.18u
++  ad=3.888p pd=16.56u as=0p ps=0u
+M1004 VDD P1 a_65_103# VDD CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 VDD a_129_83# PG3 VDD CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0.486p ps=2.88u
+M1006 VDD a_9_103# PG1 VDD CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0.486p ps=2.88u
+M1007 a_65_103# P2 a_73_10# Gnd CMOSN w=2.7u l=0.18u
++  ad=1.215p pd=6.3u as=1.458p ps=6.48u
+M1008 PG1 a_9_103# GND Gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=8.505p ps=45.9u
+M1009 VDD P3 a_129_83# VDD CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 a_145_10# P2 a_137_10# Gnd CMOSN w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=1.944p ps=8.28u
+M1011 GND a_129_83# PG3 Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1012 PG2 a_65_103# GND Gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1013 a_65_10# P0 GND Gnd CMOSN w=2.7u l=0.18u
++  ad=1.458p pd=6.48u as=0p ps=0u
+M1014 VDD P1 a_129_83# VDD CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1015 PG2 a_65_103# VDD VDD CMOSP w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1016 a_129_10# P0 GND Gnd CMOSN w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1017 GND a_9_103# PG1 Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1018 GND a_65_103# PG2 Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1019 a_129_83# P3 a_145_10# Gnd CMOSN w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1020 VDD a_65_103# PG2 VDD CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1021 a_73_10# P1 a_65_10# Gnd CMOSN w=2.7u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1022 PG3 a_129_83# GND Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1023 a_129_83# P2 VDD VDD CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1024 a_137_10# P1 a_129_10# Gnd CMOSN w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1025 VDD P1 a_9_103# VDD CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1026 PG3 a_129_83# VDD VDD CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1027 a_65_103# P0 VDD VDD CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1028 a_9_10# P0 GND Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1029 PG1 a_9_103# VDD VDD CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 a_129_83# P2 0.14fF
+C1 P2 PG3 0.10fF
+C2 PG1 VDD 0.47fF
+C3 a_9_103# VDD 2.01fF
+C4 a_129_83# VDD 2.92fF
+C5 PG1 P1 0.10fF
+C6 a_9_103# P1 0.14fF
+C7 P3 PG2 0.10fF
+C8 VDD PG3 0.47fF
+C9 a_129_83# P1 0.11fF
+C10 P2 VDD 0.29fF
+C11 PG3 P1 0.10fF
+C12 PG1 P0 0.10fF
+C13 a_9_103# P0 0.11fF
+C14 P2 P1 1.62fF
+C15 a_129_83# P0 0.11fF
+C16 P0 PG3 0.10fF
+C17 P2 P0 0.21fF
+C18 P2 a_65_103# 0.14fF
+C19 PG1 GND 0.45fF
+C20 a_9_103# GND 0.04fF
+C21 a_129_83# GND 0.04fF
+C22 VDD P1 0.41fF
+C23 GND PG3 0.45fF
+C24 VDD P0 0.19fF
+C25 a_65_103# VDD 2.19fF
+C26 P0 P1 1.98fF
+C27 a_65_103# P1 0.11fF
+C28 P2 PG2 0.10fF
+C29 a_65_103# P0 0.11fF
+C30 a_65_103# GND 0.04fF
+C31 VDD PG2 0.47fF
+C32 PG1 P3 0.10fF
+C33 a_9_103# P3 0.11fF
+C34 PG2 P1 0.10fF
+C35 a_129_83# P3 0.18fF
+C36 P3 PG3 0.10fF
+C37 P0 PG2 0.10fF
+C38 a_65_103# PG2 0.14fF
+C39 P2 P3 1.11fF
+C40 GND PG2 0.45fF
+C41 P3 VDD 0.87fF
+C42 P3 P1 0.12fF
+C43 a_9_103# PG1 0.14fF
+C44 P3 P0 0.12fF
+C45 P3 a_65_103# 0.11fF
+C46 PG1 P2 0.10fF
+C47 a_129_83# PG3 0.14fF
+C48 a_9_103# P2 0.11fF
+C49 PG3 Gnd 0.11fF
+C50 GND Gnd 0.45fF
+C51 PG2 Gnd 0.11fF
+C52 PG1 Gnd 0.25fF
+C53 P3 Gnd 0.49fF
+C54 P2 Gnd 1.23fF
+C55 P1 Gnd 1.68fF
+C56 P0 Gnd 1.59fF
+C57 VDD Gnd 3.82fF
+C58 a_129_83# Gnd 1.29fF
+C59 a_65_103# Gnd 0.01fF
+.ends

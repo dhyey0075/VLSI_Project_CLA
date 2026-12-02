@@ -1,0 +1,56 @@
+* adder4 worst case: a=1111 b=0000, c0 0->1 (no flops here)
+.include TSMC_180nm.txt
+.include adder4.spice
+.include inv_x4.spice
+.include inv.spice
+
+vsupply VDD GND 1.8
+vphi PHI GND pulse(0 1.8 0.5n 10p 10p 2n 4n)
+
+va3 A3 GND 1.8
+va2 A2 GND 1.8
+va1 A1 GND 1.8
+va0 A0 GND 1.8
+vb3 B3 GND 0
+vb2 B2 GND 0
+vb1 B1 GND 0
+vb0 B0 GND 0
+
+vc0 C0in GND pulse(0 1.8 1n 10p 10p 2n 4n)
+x_d1 C0in C0x VDD GND INV
+x_d2 C0x C0 VDD GND INV_X4
+
+x_top A3 A2 A1 A0 B3 B2 B1 B0 C0 PHI SUM3 SUM2 SUM1 SUM0 C4 VDD GND ADDER4
+
+x_ld3 SUM3 ld3 VDD GND INV
+x_ld2 SUM2 ld2 VDD GND INV
+x_ld1 SUM1 ld1 VDD GND INV
+x_ld0 SUM0 ld0 VDD GND INV
+
+.control
+set hcopypscolor = 1
+* white page, black text and grid, darker trace colours so everything is visible
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = purple
+set color7 = brown
+set xbrushwidth = 2
+tran 1p 4n
+set curplottitle= Dhyey-Bhalala-2025102024-Q9-tpd-postlayout
+plot v(C0) v(SUM0)+2 v(SUM1)+4 v(SUM2)+6 v(SUM3)+8 v(C4)+10
+meas tran tp_s0 TRIG v(C0) VAL=0.9 RISE=1 TARG v(SUM0) VAL=0.9 FALL=1
+meas tran tp_s1 TRIG v(C0) VAL=0.9 RISE=1 TARG v(SUM1) VAL=0.9 FALL=1
+meas tran tp_s2 TRIG v(C0) VAL=0.9 RISE=1 TARG v(SUM2) VAL=0.9 FALL=1
+meas tran tp_s3 TRIG v(C0) VAL=0.9 RISE=1 TARG v(SUM3) VAL=0.9 FALL=1
+meas tran tp_c4 TRIG v(C0) VAL=0.9 RISE=1 TARG v(C4)   VAL=0.9 RISE=1
+let tpd_max = max(max(tp_s0,tp_s1),max(max(tp_s2,tp_s3),tp_c4))
+print tpd_max
+meas tran iavg AVG i(vsupply) from=0.5n to=4n
+let pavg = -1.8*iavg
+print pavg
+.endc
+.end

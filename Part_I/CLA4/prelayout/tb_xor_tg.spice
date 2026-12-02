@@ -1,0 +1,31 @@
+* xor_tg as the sum block
+.include TSMC_180nm.txt
+.include xor_tg.spice
+.include inv.spice
+
+vsupply VDD GND 1.8
+vp P GND pulse(0 1.8 1n 10p 10p 2n 4n)
+vc C GND pulse(0 1.8 2n 10p 10p 4n 8n)
+
+x1 P C SUM VDD GND XOR_TG
+x_load SUM ld VDD GND INV
+
+.control
+set hcopypscolor = 1
+* white page, black text and grid, darker trace colours so everything is visible
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = purple
+set color7 = brown
+set xbrushwidth = 2
+tran 1p 10n
+set curplottitle= Dhyey-Bhalala-2025102024-Q3-sum_xor
+plot v(P) v(C)+2 v(SUM)+4
+meas tran tpd_rise TRIG v(P) VAL=0.9 RISE=1 TARG v(SUM) VAL=0.9 RISE=1
+meas tran tpd_fall TRIG v(C) VAL=0.9 RISE=1 TARG v(SUM) VAL=0.9 FALL=1
+.endc
+.end

@@ -1,0 +1,30 @@
+* dff clk to q, setup/hold sweep still to do
+.include TSMC_180nm.txt
+.include tspc_dff.spice
+
+vsupply VDD GND 1.8
+vclock CLK GND pulse(0 1.8 0.5n 20p 20p 1n 2n)
+vdata D GND pulse(0 1.8 1.5n 20p 20p 2n 4n)
+
+x1 D CLK Q VDD GND TSPC_DFF
+c_load Q GND 10f
+
+.control
+set hcopypscolor = 1
+* white page, black text and grid, darker trace colours so everything is visible
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = purple
+set color7 = brown
+set xbrushwidth = 2
+tran 1p 8n
+set curplottitle= Dhyey-Bhalala-2025102024-Q3-tspc_dff
+plot v(CLK) v(D)+2 v(Q)+4
+meas tran tcq_rise TRIG v(CLK) VAL=0.9 RISE=2 TARG v(Q) VAL=0.9 RISE=1
+meas tran tcq_fall TRIG v(CLK) VAL=0.9 RISE=3 TARG v(Q) VAL=0.9 FALL=2
+.endc
+.end

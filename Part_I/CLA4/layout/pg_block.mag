@@ -1,0 +1,63 @@
+magic
+tech scmos
+timestamp 1793886816
+<< checkpaint >>
+rect 35 159 184 162
+rect -91 113 184 159
+rect -91 101 222 113
+rect -91 72 238 101
+rect -107 -38 238 72
+rect -107 -40 190 -38
+rect -107 -67 184 -40
+<< nwell >>
+rect 102 36 117 95
+<< metal1 >>
+rect -24 86 0 92
+rect 102 86 110 92
+rect -24 0 -18 86
+rect 106 80 110 86
+rect 106 74 117 80
+rect -10 5 0 6
+rect -5 0 0 5
+rect 102 0 117 6
+<< m2contact >>
+rect -10 0 -5 5
+<< metal2 >>
+rect -40 0 -10 5
+<< metal3 >>
+rect 2 34 7 40
+rect 19 35 24 41
+rect 79 29 84 34
+rect 118 27 123 41
+rect 150 34 155 46
+rect 166 29 171 34
+<< m4contact >>
+rect 19 41 24 46
+rect 118 41 123 46
+rect 2 29 7 34
+rect 150 29 155 34
+<< metal4 >>
+rect 24 41 118 46
+rect 7 29 150 34
+use and2  a
+timestamp 1793900000
+transform 1 0 117 0 1 0
+box 0 0 56 80
+use xor_tgp  x
+timestamp 1793900000
+transform 1 0 0 0 1 0
+box 0 0 102 92
+<< labels >>
+rlabel metal1 -24 0 -18 6 0 VDD
+port 5 nsew
+rlabel metal2 -40 0 -34 5 0 GND
+port 6 nsew
+rlabel metal3 19 35 24 40 0 A
+port 1 nsew
+rlabel metal3 2 35 7 40 0 B
+port 2 nsew
+rlabel metal3 79 29 84 34 0 P
+port 3 nsew
+rlabel metal3 166 29 171 34 0 G
+port 4 nsew
+<< end >>

@@ -1,0 +1,75 @@
+* SPICE3 file created from dom_c3.ext - technology: scmos
+
+.subckt dom_c3 G0 G1 G2 P1 P2 PG C0 PHI C VDD GND
+M1000 C a_41_10# GND Gnd CMOSN w=0.45u l=0.18u
++  ad=0.2025p pd=1.8u as=1.8225p ps=9.9u
+M1001 a_9_10# PG a_49_10# Gnd CMOSN w=3.6u l=0.18u
++  ad=4.374p pd=21.78u as=1.944p ps=8.28u
+M1002 a_41_10# PHI VDD VDD CMOSP w=2.25u l=0.18u
++  ad=1.0368p pd=5.58u as=3.1914p ps=17.82u
+M1003 a_41_10# G2 a_9_10# Gnd CMOSN w=1.8u l=0.18u
++  ad=2.592p pd=12.78u as=0p ps=0u
+M1004 a_41_10# P2 a_2_10# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1005 VDD C a_41_10# VDD CMOSP w=0.27u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 GND PHI a_9_10# Gnd CMOSN w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 a_25_10# G0 a_9_10# Gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1008 a_49_10# C0 a_41_10# Gnd CMOSN w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1009 C a_41_10# VDD VDD CMOSP w=2.25u l=0.18u
++  ad=1.215p pd=5.58u as=0p ps=0u
+M1010 a_2_10# P1 a_25_10# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1011 a_9_10# G1 a_2_10# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1012 VDD a_41_10# C VDD CMOSP w=2.25u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 C0 PG 0.17fF
+C1 C0 a_41_10# 0.08fF
+C2 a_9_10# C0 0.01fF
+C3 C a_41_10# 0.27fF
+C4 PG a_41_10# 0.13fF
+C5 a_9_10# P1 0.01fF
+C6 a_9_10# PG 0.01fF
+C7 a_9_10# a_41_10# 0.75fF
+C8 PHI VDD 0.17fF
+C9 a_2_10# P1 0.13fF
+C10 a_2_10# a_41_10# 0.57fF
+C11 a_9_10# a_2_10# 0.73fF
+C12 C0 P2 0.26fF
+C13 G1 G0 0.03fF
+C14 P1 P2 0.25fF
+C15 a_9_10# P2 0.01fF
+C16 PHI C 0.03fF
+C17 a_41_10# G2 0.18fF
+C18 a_9_10# G2 0.06fF
+C19 PHI a_41_10# 0.10fF
+C20 PHI PG 0.12fF
+C21 a_9_10# PHI 0.06fF
+C22 C GND 0.09fF
+C23 GND a_41_10# 0.13fF
+C24 a_9_10# GND 0.99fF
+C25 a_2_10# G1 0.08fF
+C26 a_2_10# GND 0.08fF
+C27 C VDD 0.75fF
+C28 a_41_10# VDD 0.81fF
+C29 P1 G0 0.25fF
+C30 a_9_10# G0 0.06fF
+C31 a_2_10# G0 0.08fF
+C32 GND Gnd 0.43fF
+C33 G2 Gnd 0.44fF
+C34 PG Gnd 0.33fF
+C35 C0 Gnd 0.34fF
+C36 P2 Gnd 0.46fF
+C37 P1 Gnd 0.44fF
+C38 G0 Gnd 0.46fF
+C39 G1 Gnd 0.46fF
+C40 PHI Gnd 0.04fF
+C41 VDD Gnd 3.88fF
+C42 a_9_10# Gnd 0.87fF
+C43 a_2_10# Gnd 0.33fF
+C44 a_41_10# Gnd 0.43fF
+.ends

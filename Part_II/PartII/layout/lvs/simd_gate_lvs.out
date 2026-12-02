@@ -1,0 +1,32 @@
+Class simd_gate:  Merged 3 devices.
+
+Subcircuit summary:
+Circuit 1: simd_gate                       |Circuit 2: SIMD_GATE_AND                   
+-------------------------------------------|-------------------------------------------
+CMOSP (4)                                  |CMOSP (4)                                  
+CMOSN (4)                                  |CMOSN (4)                                  
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+CMOSP1000 vs. CMOSP_op:
+ W circuit1: 1.8e-06   circuit2: 7.2e-06   (delta=120%, cutoff=1%)
+ M circuit1: 4   circuit2: 1   (delta=3, cutoff=0)
+
+Subcircuit pins:
+Circuit 1: simd_gate                       |Circuit 2: SIMD_GATE_AND                   
+-------------------------------------------|-------------------------------------------
+GND                                        |GND                                        
+VDD                                        |VDD                                        
+SIMD                                       |SIMD                                       
+CIN                                        |CIN                                        
+COUT                                       |COUT                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes simd_gate and SIMD_GATE_AND are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: simd_gate

@@ -1,0 +1,32 @@
+* low half of the 8 bit adder = the part I top_cla4, plus its carry C4 brought out to the gating cell
+
+.subckt HALF_LO A3 A2 A1 A0 B3 B2 B1 B0 C0 CLK Q3 Q2 Q1 Q0 COUT C4 VDD GND
+* input flops
+x_fa3 A3 CLK a3r VDD GND TSPC_DFF
+x_fa2 A2 CLK a2r VDD GND TSPC_DFF
+x_fa1 A1 CLK a1r VDD GND TSPC_DFF
+x_fa0 A0 CLK a0r VDD GND TSPC_DFF
+x_fb3 B3 CLK b3r VDD GND TSPC_DFF
+x_fb2 B2 CLK b2r VDD GND TSPC_DFF
+x_fb1 B1 CLK b1r VDD GND TSPC_DFF
+x_fb0 B0 CLK b0r VDD GND TSPC_DFF
+x_fc0 C0 CLK c0r VDD GND TSPC_DFF
+
+* domino evaluates in the low half of the clock, PHI driven by INV_X4 like in the layout
+x_clkb CLK PHI VDD GND INV_X4
+
+x_add a3r a2r a1r a0r b3r b2r b1r b0r c0r PHI s3 s2 s1 s0 C4 VDD GND ADDER4
+
+* 20L/10L load on every sum bit
+x_ld3 s3 ld3 VDD GND INV
+x_ld2 s2 ld2 VDD GND INV
+x_ld1 s1 ld1 VDD GND INV
+x_ld0 s0 ld0 VDD GND INV
+
+* output flops
+x_fs3 s3 CLK Q3 VDD GND TSPC_DFF
+x_fs2 s2 CLK Q2 VDD GND TSPC_DFF
+x_fs1 s1 CLK Q1 VDD GND TSPC_DFF
+x_fs0 s0 CLK Q0 VDD GND TSPC_DFF
+x_fco C4 CLK COUT VDD GND TSPC_DFF
+.ends HALF_LO

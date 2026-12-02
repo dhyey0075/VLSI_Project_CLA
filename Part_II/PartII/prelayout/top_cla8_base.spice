@@ -1,0 +1,14 @@
+* 8 bit baseline adder with flops (same structure as the layout):
+* low half (part I top_cla4) + high half (top_cla4 without the C0 flop), low C4 wired straight into the high half
+* each half has its own PHI inverter (INV_X4) like part I
+.include adder4.spice
+.include tspc_dff.spice
+.include inv.spice
+.include inv_x4.spice
+.include half_lo.spice
+.include half_hi.spice
+
+.subckt TOP_CLA8_BASE A7 A6 A5 A4 A3 A2 A1 A0 B7 B6 B5 B4 B3 B2 B1 B0 C0 CLK Q7 Q6 Q5 Q4 Q3 Q2 Q1 Q0 QCOUT0 QCOUT VDD GND
+x_lo A3 A2 A1 A0 B3 B2 B1 B0 C0 CLK Q3 Q2 Q1 Q0 QCOUT0 c4lo VDD GND HALF_LO
+x_hi A7 A6 A5 A4 B7 B6 B5 B4 c4lo CLK Q7 Q6 Q5 Q4 QCOUT VDD GND HALF_HI
+.ends TOP_CLA8_BASE

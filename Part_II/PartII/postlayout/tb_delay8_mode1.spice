@@ -1,0 +1,45 @@
+* postlayout worst case delay, simd-mode1: A=0xFF B=0x00, C0 0->1 (vector 1)
+* trigger = CLK falling (PHI rises, domino starts evaluating), target = S7 (S3 in mode 1) before the output flop
+.include TSMC_180nm.txt
+.include top_cla8.spice
+
+vsupply VDD GND 1.8
+vclock CLK GND pulse(0 1.8 2.0n 10p 10p 1.99n 4.0n)
+va0 A0 GND pwl(0 0 0.400n 0.0 0.420n 1.8 4.400n 1.8 4.420n 1.8 8.400n 1.8 8.420n 1.8 12.400n 1.8 12.420n 1.8)
+va1 A1 GND pwl(0 0 0.400n 0.0 0.420n 1.8 4.400n 1.8 4.420n 1.8 8.400n 1.8 8.420n 1.8 12.400n 1.8 12.420n 1.8)
+va2 A2 GND pwl(0 0 0.400n 0.0 0.420n 1.8 4.400n 1.8 4.420n 1.8 8.400n 1.8 8.420n 1.8 12.400n 1.8 12.420n 1.8)
+va3 A3 GND pwl(0 0 0.400n 0.0 0.420n 1.8 4.400n 1.8 4.420n 1.8 8.400n 1.8 8.420n 1.8 12.400n 1.8 12.420n 1.8)
+va4 A4 GND pwl(0 0 0.400n 0.0 0.420n 1.8 4.400n 1.8 4.420n 1.8 8.400n 1.8 8.420n 1.8 12.400n 1.8 12.420n 1.8)
+va5 A5 GND pwl(0 0 0.400n 0.0 0.420n 1.8 4.400n 1.8 4.420n 1.8 8.400n 1.8 8.420n 1.8 12.400n 1.8 12.420n 1.8)
+va6 A6 GND pwl(0 0 0.400n 0.0 0.420n 1.8 4.400n 1.8 4.420n 1.8 8.400n 1.8 8.420n 1.8 12.400n 1.8 12.420n 1.8)
+va7 A7 GND pwl(0 0 0.400n 0.0 0.420n 1.8 4.400n 1.8 4.420n 1.8 8.400n 1.8 8.420n 1.8 12.400n 1.8 12.420n 1.8)
+vb0 B0 GND pwl(0 0 0.400n 0.0 0.420n 0.0 4.400n 0.0 4.420n 0.0 8.400n 0.0 8.420n 0.0 12.400n 0.0 12.420n 0.0)
+vb1 B1 GND pwl(0 0 0.400n 0.0 0.420n 0.0 4.400n 0.0 4.420n 0.0 8.400n 0.0 8.420n 0.0 12.400n 0.0 12.420n 0.0)
+vb2 B2 GND pwl(0 0 0.400n 0.0 0.420n 0.0 4.400n 0.0 4.420n 0.0 8.400n 0.0 8.420n 0.0 12.400n 0.0 12.420n 0.0)
+vb3 B3 GND pwl(0 0 0.400n 0.0 0.420n 0.0 4.400n 0.0 4.420n 0.0 8.400n 0.0 8.420n 0.0 12.400n 0.0 12.420n 0.0)
+vb4 B4 GND pwl(0 0 0.400n 0.0 0.420n 0.0 4.400n 0.0 4.420n 0.0 8.400n 0.0 8.420n 0.0 12.400n 0.0 12.420n 0.0)
+vb5 B5 GND pwl(0 0 0.400n 0.0 0.420n 0.0 4.400n 0.0 4.420n 0.0 8.400n 0.0 8.420n 0.0 12.400n 0.0 12.420n 0.0)
+vb6 B6 GND pwl(0 0 0.400n 0.0 0.420n 0.0 4.400n 0.0 4.420n 0.0 8.400n 0.0 8.420n 0.0 12.400n 0.0 12.420n 0.0)
+vb7 B7 GND pwl(0 0 0.400n 0.0 0.420n 0.0 4.400n 0.0 4.420n 0.0 8.400n 0.0 8.420n 0.0 12.400n 0.0 12.420n 0.0)
+vc0 C0 GND pwl(0 0 0.400n 0.0 0.420n 0.0 4.400n 0.0 4.420n 1.8 8.400n 1.8 8.420n 0.0 12.400n 0.0 12.420n 1.8)
+vsimd SIMD GND 1.8
+x_top A7 A6 A5 A4 A3 A2 A1 A0 B7 B6 B5 B4 B3 B2 B1 B0 C0 SIMD CLK Q7 Q6 Q5 Q4 Q3 Q2 Q1 Q0 QCOUT0 QCOUT VDD GND TOP_CLA8
+
+.control
+set hcopypscolor = 1
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = purple
+set color7 = brown
+set xbrushwidth = 2
+tran 1p 12.0n
+meas tran tpd TRIG v(CLK) VAL=0.9 FALL=2 TARG v(x_top.x_lay.lo/s3/X) VAL=0.9 FALL=1
+meas tran tp_s3 TRIG v(CLK) VAL=0.9 FALL=2 TARG v(x_top.x_lay.lo/s3/X) VAL=0.9 FALL=1
+set curplottitle= Dhyey-Bhalala-2025102024-P2-post-delay-simd-mode1
+plot v(CLK) v(C0)+2 v(x_top.x_lay.lo/s3/X)+4 v(x_top.x_lay.hi/s3/X)+6 xlimit 7.6n 9.2n
+.endc
+.end

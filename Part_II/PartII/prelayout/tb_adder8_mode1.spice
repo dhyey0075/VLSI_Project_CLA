@@ -1,0 +1,67 @@
+* adder8 (and) worst case: A=0xFF B=0x00, C0 0->1, SIMD_MODE=1
+* no flops here, same setup as tb_adder4 (C0 through INV -> INV_X4, PHI evaluate from 0.5n)
+.include TSMC_180nm.txt
+.include adder8_and.spice
+.include inv_x4.spice
+.include inv.spice
+
+vsupply VDD GND 1.8
+vphi PHI GND pulse(0 1.8 0.5n 10p 10p 2n 4n)
+va0 A0 GND 1.8
+va1 A1 GND 1.8
+va2 A2 GND 1.8
+va3 A3 GND 1.8
+va4 A4 GND 1.8
+va5 A5 GND 1.8
+va6 A6 GND 1.8
+va7 A7 GND 1.8
+vb0 B0 GND 0
+vb1 B1 GND 0
+vb2 B2 GND 0
+vb3 B3 GND 0
+vb4 B4 GND 0
+vb5 B5 GND 0
+vb6 B6 GND 0
+vb7 B7 GND 0
+vsimd SIMD GND 1.8
+vc0 C0in GND pulse(0 1.8 1n 10p 10p 2n 4n)
+x_d1 C0in C0x VDD GND INV
+x_d2 C0x C0 VDD GND INV_X4
+
+x_add A7 A6 A5 A4 A3 A2 A1 A0 B7 B6 B5 B4 B3 B2 B1 B0 C0 SIMD PHI S7 S6 S5 S4 S3 S2 S1 S0 COUT0 COUT VDD GND ADDER8_AND
+x_ld0 S0 ld0 VDD GND INV
+x_ld1 S1 ld1 VDD GND INV
+x_ld2 S2 ld2 VDD GND INV
+x_ld3 S3 ld3 VDD GND INV
+x_ld4 S4 ld4 VDD GND INV
+x_ld5 S5 ld5 VDD GND INV
+x_ld6 S6 ld6 VDD GND INV
+x_ld7 S7 ld7 VDD GND INV
+
+.control
+set hcopypscolor = 1
+* white page, black text and grid
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = purple
+set color7 = brown
+set xbrushwidth = 2
+tran 1p 4n
+set curplottitle= Dhyey-Bhalala-2025102024-P2-worstcase-simd-mode1
+plot v(C0) v(S0)+2 v(S3)+4 v(COUT0)+6 v(S4)+8 v(S7)+10 v(COUT)+12
+meas tran tp_s0 TRIG v(C0) VAL=0.9 RISE=1 TARG v(S0) VAL=0.9 FALL=1
+meas tran tp_s1 TRIG v(C0) VAL=0.9 RISE=1 TARG v(S1) VAL=0.9 FALL=1
+meas tran tp_s2 TRIG v(C0) VAL=0.9 RISE=1 TARG v(S2) VAL=0.9 FALL=1
+meas tran tp_s3 TRIG v(C0) VAL=0.9 RISE=1 TARG v(S3) VAL=0.9 FALL=1
+meas tran tp_cout0 TRIG v(C0) VAL=0.9 RISE=1 TARG v(COUT0) VAL=0.9 RISE=1
+let tpd_max = max(max(max(tp_s0,tp_s1),max(tp_s2,tp_s3)),tp_cout0)
+print tpd_max
+meas tran iavg AVG i(vsupply) from=0.5n to=4n
+let pavg = -1.8*iavg
+print pavg
+.endc
+.end

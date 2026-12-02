@@ -1,0 +1,28 @@
+* PG1=P1P0  PG2=P2P1P0  PG3=P3P2P1P0, ready way before c0 shows up
+* NAND4 pmos 3.6u and the output inverters skewed (n 3.6u / p 1.8u) so PG falls fast in the precharge half
+.subckt GROUP_P P0 P1 P2 P3 PG1 PG2 PG3 VDD GND
+mnp2_0 nd2 P0 VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+mnp2_1 nd2 P1 VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+mnn2_0 nd2 P0 nn2_0 GND CMOSN w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+mnn2_1 nn2_0 P1 GND GND CMOSN w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+mip2 PG1 nd2 VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+min2 PG1 nd2 GND GND CMOSN w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+mnp3_0 nd3 P0 VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+mnp3_1 nd3 P1 VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+mnp3_2 nd3 P2 VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+mnn3_0 nd3 P0 nn3_0 GND CMOSN w=2.7u l=0.18u ad=1.35p as=1.35p pd=6.4u ps=6.4u
+mnn3_1 nn3_0 P1 nn3_1 GND CMOSN w=2.7u l=0.18u ad=1.35p as=1.35p pd=6.4u ps=6.4u
+mnn3_2 nn3_1 P2 GND GND CMOSN w=2.7u l=0.18u ad=1.35p as=1.35p pd=6.4u ps=6.4u
+mip3 PG2 nd3 VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+min3 PG2 nd3 GND GND CMOSN w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+mnp4_0 nd4 P0 VDD VDD CMOSP w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+mnp4_1 nd4 P1 VDD VDD CMOSP w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+mnp4_2 nd4 P2 VDD VDD CMOSP w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+mnp4_3 nd4 P3 VDD VDD CMOSP w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+mnn4_0 nd4 P0 nn4_0 GND CMOSN w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+mnn4_1 nn4_0 P1 nn4_1 GND CMOSN w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+mnn4_2 nn4_1 P2 nn4_2 GND CMOSN w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+mnn4_3 nn4_2 P3 GND GND CMOSN w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+mip4 PG3 nd4 VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+min4 PG3 nd4 GND GND CMOSN w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+.ends GROUP_P

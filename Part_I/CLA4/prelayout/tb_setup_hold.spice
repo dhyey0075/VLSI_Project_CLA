@@ -1,0 +1,77 @@
+* tspc dff setup and hold sweep
+.include TSMC_180nm.txt
+.include tspc_dff.spice
+
+.param tsu=200p
+.param th=200p
+vsupply VDD GND 1.8
+* rising clock edges at 0.51n and 2.51n (50% points)
+vclock CLK GND pulse(0 1.8 0.5n 20p 20p 1n 2n)
+* setup run: D rises tsu before the 2nd clock edge
+vd D GND pwl(0 0 {2.50n-tsu} 0 {2.52n-tsu} 1.8)
+* hold run: D is 1 early, falls th after the 2nd clock edge
+vdh DH GND pwl(0 0 1.5n 0 1.52n 1.8 {2.50n+th} 1.8 {2.52n+th} 0)
+
+x1 D CLK Q VDD GND TSPC_DFF
+x2 DH CLK QH VDD GND TSPC_DFF
+c1 Q GND 10f
+c2 QH GND 10f
+
+.control
+set hcopypscolor = 1
+* white page, black text and grid, darker trace colours so everything is visible
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = purple
+set color7 = brown
+set xbrushwidth = 2
+setplot new
+set res = $curplot
+let tsu_ps = vector(16)
+let tcq_ps = vector(16)
+let th_ps = vector(16)
+let qh_end = vector(16)
+* ---- setup sweep: move D closer and closer to the clock edge
+let k = 0
+foreach s 300 200 150 100 80 60 50 40 30 25 20 15 10 5 0 -10
+  alterparam tsu = {$s*1e-12}
+  reset
+  tran 1p 3.4n
+  meas tran cq TRIG v(CLK) VAL=0.9 RISE=2 TARG v(Q) VAL=0.9 RISE=1
+  let qe = v(Q)[length(v(Q))-1]
+  if qe < 0.9
+    let cq = 0
+  end
+  let cqp = cq*1e12
+  set cqs = "$&cqp"
+  setplot $res
+  let tsu_ps[k] = $s
+  let tcq_ps[k] = $cqs
+  let k = k + 1
+end
+* ---- hold sweep: D falls th after the clock edge (negative = before the edge)
+let k = 0
+foreach h 50 20 10 0 -5 -10 -15 -20 -25 -30 -35 -40 -45 -50 -60 -80
+  alterparam th = {$h*1e-12}
+  reset
+  tran 1p 3.4n
+  let qhe = v(QH)[length(v(QH))-1]
+  set qhs = "$&qhe"
+  setplot $res
+  let th_ps[k] = $h
+  let qh_end[k] = $qhs
+  let k = k + 1
+end
+setplot $res
+print tsu_ps tcq_ps
+print th_ps qh_end
+set curplottitle= Dhyey-Bhalala-2025102024-Q4-setup
+plot tcq_ps vs tsu_ps xlabel 'D-to-CLK time t_su (ps)' ylabel 'clk-to-Q (ps)'
+set curplottitle= Dhyey-Bhalala-2025102024-Q4-hold
+plot qh_end vs th_ps xlabel 'CLK-to-D time t_h (ps)' ylabel 'Q after the edge (V)'
+.endc
+.end

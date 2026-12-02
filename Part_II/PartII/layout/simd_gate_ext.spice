@@ -1,0 +1,48 @@
+* SPICE3 file created from simd_gate.ext - technology: scmos
+
+.subckt simd_gate SIMD CIN COUT VDD GND
+M1000 COUT a_25_62# VDD VDD CMOSP w=1.8u l=0.18u
++  ad=1.944p pd=9.36u as=4.212p ps=23.58u
+M1001 COUT a_25_62# GND Gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=2.025p ps=11.7u
+M1002 VDD CIN a_25_62# VDD CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0.486p ps=2.88u
+M1003 VDD a_25_62# COUT VDD CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 a_25_10# a_9_10# GND Gnd CMOSN w=2.7u l=0.18u
++  ad=1.458p pd=6.48u as=0p ps=0u
+M1005 VDD a_25_62# COUT VDD CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 a_9_10# SIMD VDD VDD CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1007 a_25_62# CIN a_25_10# Gnd CMOSN w=2.7u l=0.18u
++  ad=1.458p pd=6.48u as=0p ps=0u
+M1008 a_9_10# SIMD GND Gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1009 a_25_62# a_9_10# VDD VDD CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 COUT a_25_62# VDD VDD CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 VDD CIN 0.14fF
+C1 a_25_62# COUT 0.15fF
+C2 CIN GND 0.01fF
+C3 VDD SIMD 0.06fF
+C4 a_25_62# VDD 0.72fF
+C5 a_25_62# CIN 0.19fF
+C6 SIMD GND 0.03fF
+C7 a_25_62# GND 0.10fF
+C8 CIN a_25_10# 0.01fF
+C9 a_9_10# VDD 0.50fF
+C10 a_9_10# CIN 0.14fF
+C11 a_9_10# GND 0.49fF
+C12 VDD COUT 0.87fF
+C13 a_9_10# SIMD 0.10fF
+C14 COUT GND 0.14fF
+C15 GND Gnd 0.45fF
+C16 COUT Gnd 0.32fF
+C17 CIN Gnd 0.12fF
+C18 SIMD Gnd 0.34fF
+C19 VDD Gnd 4.07fF
+C20 a_25_62# Gnd 0.37fF
+C21 a_9_10# Gnd 0.19fF
+.ends

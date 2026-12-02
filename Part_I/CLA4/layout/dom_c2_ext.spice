@@ -1,0 +1,60 @@
+* SPICE3 file created from dom_c2.ext - technology: scmos
+
+.subckt dom_c2 G0 G1 P1 PG C0 PHI C VDD GND
+M1000 a_17_10# P1 a_9_10# Gnd CMOSN w=1.8u l=0.18u
++  ad=2.592p pd=12.78u as=0.972p ps=4.68u
+M1001 a_17_10# G1 a_2_10# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=3.564p ps=17.28u
+M1002 VDD a_17_10# C VDD CMOSP w=2.25u l=0.18u
++  ad=3.1914p pd=17.82u as=1.215p ps=5.58u
+M1003 GND PHI a_2_10# Gnd CMOSN w=3.6u l=0.18u
++  ad=1.8225p pd=9.9u as=0p ps=0u
+M1004 C a_17_10# VDD VDD CMOSP w=2.25u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 a_17_10# PHI VDD VDD CMOSP w=2.25u l=0.18u
++  ad=1.0368p pd=5.58u as=0p ps=0u
+M1006 a_25_10# C0 a_17_10# Gnd CMOSN w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1007 VDD C a_17_10# VDD CMOSP w=0.27u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1008 a_2_10# PG a_25_10# Gnd CMOSN w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1009 C a_17_10# GND Gnd CMOSN w=0.45u l=0.18u
++  ad=0.2025p pd=1.8u as=0p ps=0u
+M1010 a_9_10# G0 a_2_10# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 a_2_10# PG 0.01fF
+C1 a_17_10# VDD 0.81fF
+C2 P1 a_2_10# 0.01fF
+C3 GND a_17_10# 0.13fF
+C4 a_2_10# G0 0.06fF
+C5 a_17_10# a_2_10# 0.75fF
+C6 PHI PG 0.12fF
+C7 G1 a_17_10# 0.18fF
+C8 a_17_10# C 0.27fF
+C9 C0 a_2_10# 0.01fF
+C10 PHI a_17_10# 0.10fF
+C11 C VDD 0.75fF
+C12 a_17_10# PG 0.13fF
+C13 GND a_2_10# 0.95fF
+C14 P1 G0 0.25fF
+C15 C0 PG 0.17fF
+C16 PHI VDD 0.17fF
+C17 GND C 0.09fF
+C18 G1 a_2_10# 0.06fF
+C19 P1 C0 0.17fF
+C20 PHI a_2_10# 0.06fF
+C21 a_17_10# C0 0.08fF
+C22 PHI C 0.03fF
+C23 GND Gnd 0.42fF
+C24 G1 Gnd 0.44fF
+C25 PG Gnd 0.33fF
+C26 C0 Gnd 0.34fF
+C27 P1 Gnd 0.44fF
+C28 G0 Gnd 0.46fF
+C29 C Gnd 0.34fF
+C30 PHI Gnd 0.04fF
+C31 VDD Gnd 3.68fF
+C32 a_2_10# Gnd 0.66fF
+C33 a_17_10# Gnd 1.00fF
+.ends

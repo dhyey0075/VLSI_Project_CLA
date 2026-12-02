@@ -1,0 +1,206 @@
+magic
+tech scmos
+timestamp 1793886818
+<< checkpaint >>
+rect -91 207 49 210
+rect -91 189 67 207
+rect 126 189 583 213
+rect -91 180 643 189
+rect -91 152 653 180
+rect -91 141 666 152
+rect -91 111 681 141
+rect -91 72 701 111
+rect -107 -28 701 72
+rect -107 -31 666 -28
+rect -107 -40 583 -31
+rect -107 -67 67 -40
+rect 126 -67 583 -40
+<< nwell >>
+rect 193 97 205 146
+rect 278 103 290 146
+rect 379 103 391 146
+rect 504 103 516 146
+<< metal1 >>
+rect -24 140 -18 143
+rect 197 140 205 143
+rect -24 134 0 140
+rect 193 137 205 140
+rect 278 137 290 143
+rect 379 137 391 143
+rect 504 137 516 143
+rect 193 134 201 137
+rect -24 0 -18 134
+rect -10 5 0 6
+rect -5 0 0 5
+rect 193 0 205 6
+rect 278 0 290 6
+rect 379 0 391 6
+rect 504 0 516 6
+<< m2contact >>
+rect -10 0 -5 5
+<< metal2 >>
+rect -40 0 -10 5
+<< metal3 >>
+rect 0 95 5 117
+rect 222 99 227 108
+rect 315 99 320 108
+rect 9 91 14 95
+rect 440 99 445 108
+rect 0 86 14 91
+rect 0 77 14 82
+rect 0 68 5 73
+rect 9 59 14 77
+rect 218 80 223 86
+rect 205 74 210 80
+rect 311 80 316 86
+rect 428 80 433 95
+rect 437 80 442 86
+rect 284 77 295 79
+rect 279 74 295 77
+rect 226 68 231 74
+rect 303 59 308 74
+rect 319 50 324 74
+rect 343 50 348 74
+rect 391 50 396 79
+rect 407 74 412 79
+rect 468 75 521 80
+rect 420 59 425 74
+rect 41 39 46 45
+rect 105 32 110 44
+rect 177 41 182 44
+rect 176 36 182 41
+rect 262 39 267 44
+rect 363 39 368 44
+rect 444 32 449 74
+rect 468 69 473 75
+rect 529 50 534 85
+rect 540 68 545 80
+rect 553 59 558 85
+rect 562 80 567 95
+rect 571 82 576 117
+rect 581 99 586 108
+rect 585 80 599 85
+rect 576 72 582 74
+rect 571 69 582 72
+rect 488 39 493 44
+rect 594 41 599 80
+rect 609 69 614 74
+rect 629 39 634 44
+<< m4contact >>
+rect 0 117 5 122
+rect 571 117 576 122
+rect 222 108 227 113
+rect 9 95 14 100
+rect 315 108 320 113
+rect 440 108 445 113
+rect 428 95 433 100
+rect 218 86 223 91
+rect 0 63 5 68
+rect 205 80 210 85
+rect 311 86 316 91
+rect 279 77 284 82
+rect 562 95 567 100
+rect 437 86 442 91
+rect 290 69 295 74
+rect 226 63 231 68
+rect 9 54 14 59
+rect 303 54 308 59
+rect 41 45 46 50
+rect 319 45 324 50
+rect 343 45 348 50
+rect 407 69 412 74
+rect 420 54 425 59
+rect 391 45 396 50
+rect 171 36 176 41
+rect 105 27 110 32
+rect 540 63 545 68
+rect 581 108 586 113
+rect 571 72 576 77
+rect 553 54 558 59
+rect 529 45 534 50
+rect 594 36 599 41
+rect 444 27 449 32
+<< metal4 >>
+rect 5 117 571 122
+rect 227 108 315 113
+rect 320 108 440 113
+rect 445 108 581 113
+rect 14 95 428 100
+rect 433 95 562 100
+rect 223 86 311 91
+rect 316 86 437 91
+rect 442 86 536 91
+rect 210 82 212 85
+rect 210 80 279 82
+rect 207 77 279 80
+rect 531 79 536 86
+rect 531 77 576 79
+rect 531 74 571 77
+rect 295 69 407 74
+rect 412 73 521 74
+rect 412 69 527 73
+rect 516 68 527 69
+rect 5 63 226 68
+rect 522 63 540 68
+rect 14 54 303 59
+rect 308 54 420 59
+rect 425 54 553 59
+rect 46 45 319 50
+rect 348 45 391 50
+rect 396 45 529 50
+rect 176 36 594 41
+rect 110 27 444 32
+use dom_c4  c4
+timestamp 1793900000
+transform 1 0 516 0 1 0
+box 0 0 129 143
+use dom_c3  c3
+timestamp 1793900000
+transform 1 0 391 0 1 0
+box 0 0 113 143
+use dom_c2  c2
+timestamp 1793900000
+transform 1 0 290 0 1 0
+box 0 0 89 143
+use dom_c1  c1
+timestamp 1793900000
+transform 1 0 205 0 1 0
+box 0 0 73 143
+use group_p  gp
+timestamp 1793900000
+transform 1 0 0 0 1 0
+box 0 0 193 140
+<< labels >>
+rlabel metal1 -24 0 -18 6 0 VDD
+port 15 nsew
+rlabel metal2 -40 0 -34 5 0 GND
+port 16 nsew
+rlabel metal3 0 68 5 73 0 P0
+port 1 nsew
+rlabel metal3 0 77 5 82 0 P1
+port 2 nsew
+rlabel metal3 0 86 5 91 0 P2
+port 3 nsew
+rlabel metal3 0 95 5 100 0 P3
+port 4 nsew
+rlabel metal3 205 74 210 79 0 G0
+port 5 nsew
+rlabel metal3 343 69 348 74 0 G1
+port 6 nsew
+rlabel metal3 468 69 473 74 0 G2
+port 7 nsew
+rlabel metal3 609 69 614 74 0 G3
+port 8 nsew
+rlabel metal3 218 80 223 85 0 C0
+port 9 nsew
+rlabel metal3 222 99 227 104 0 PHI
+port 10 nsew
+rlabel metal3 262 39 267 44 0 C1
+port 11 nsew
+rlabel metal3 363 39 368 44 0 C2
+port 12 nsew
+rlabel metal3 488 39 493 44 0 C3
+port 13 nsew
+rlabel metal3 629 39 634 44 0 C4
+port 14 nsew
+<< end >>

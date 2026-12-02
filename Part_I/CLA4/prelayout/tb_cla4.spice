@@ -1,0 +1,45 @@
+* cla4 alone, worst case: p=1111 g=0000, c0 goes 0->1
+.include TSMC_180nm.txt
+.include cla4.spice
+.include inv_x4.spice
+.include inv.spice
+
+vsupply VDD GND 1.8
+vphi PHI GND pulse(0 1.8 0.5n 10p 10p 2n 4n)
+vp0 P0 GND 1.8
+vp1 P1 GND 1.8
+vp2 P2 GND 1.8
+vp3 P3 GND 1.8
+vg0 G0 GND 0
+vg1 G1 GND 0
+vg2 G2 GND 0
+vg3 G3 GND 0
+
+* c0 through a real driver, not an ideal source
+vc0 C0in GND pulse(0 1.8 1n 10p 10p 2n 4n)
+x_d1 C0in C0x VDD GND INV
+x_d2 C0x C0 VDD GND INV_X4
+
+x1 P0 P1 P2 P3 G0 G1 G2 G3 C0 PHI C1 C2 C3 C4 VDD GND CLA4
+
+.control
+set hcopypscolor = 1
+* white page, black text and grid, darker trace colours so everything is visible
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = purple
+set color7 = brown
+set xbrushwidth = 2
+tran 1p 4n
+set curplottitle= Dhyey-Bhalala-2025102024-Q3-cla4
+plot v(PHI) v(C0)+2 v(C1)+4 v(C2)+6 v(C3)+8 v(C4)+10
+meas tran tp_c1 TRIG v(C0) VAL=0.9 RISE=1 TARG v(C1) VAL=0.9 RISE=1
+meas tran tp_c2 TRIG v(C0) VAL=0.9 RISE=1 TARG v(C2) VAL=0.9 RISE=1
+meas tran tp_c3 TRIG v(C0) VAL=0.9 RISE=1 TARG v(C3) VAL=0.9 RISE=1
+meas tran tp_c4 TRIG v(C0) VAL=0.9 RISE=1 TARG v(C4) VAL=0.9 RISE=1
+.endc
+.end

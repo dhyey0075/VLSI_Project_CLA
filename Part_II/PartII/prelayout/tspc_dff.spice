@@ -1,0 +1,14 @@
+* all devices 2x, output inverter 3.6/2.7 (strong nmos so Q falls fast)
+.subckt TSPC_DFF D CLK Q VDD GND
+m1 n1 D VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m2 x CLK n1 VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m3 x D GND GND CMOSN w=0.9u l=0.18u ad=0.45p as=0.45p pd=2.8u ps=2.8u
+m4 y CLK VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m5 y x n2 GND CMOSN w=0.9u l=0.18u ad=0.45p as=0.45p pd=2.8u ps=2.8u
+m6 n2 CLK GND GND CMOSN w=0.9u l=0.18u ad=0.45p as=0.45p pd=2.8u ps=2.8u
+m7 Q_bar y VDD VDD CMOSP w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m8 Q_bar y n3 GND CMOSN w=0.9u l=0.18u ad=0.45p as=0.45p pd=2.8u ps=2.8u
+m9 n3 CLK GND GND CMOSN w=0.9u l=0.18u ad=0.45p as=0.45p pd=2.8u ps=2.8u
+m10 Q Q_bar VDD VDD CMOSP w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+m11 Q Q_bar GND GND CMOSN w=2.7u l=0.18u ad=1.35p as=1.35p pd=6.4u ps=6.4u
+.ends TSPC_DFF

@@ -1,0 +1,356 @@
+Flattening unmatched subcell XOR_TGP in circuit PG_BLOCK (1)(1 instance)
+Flattening unmatched subcell AND2 in circuit PG_BLOCK (1)(1 instance)
+Flattening unmatched subcell GROUP_P in circuit CLA4 (1)(1 instance)
+Flattening unmatched subcell DOM_C1 in circuit CLA4 (1)(1 instance)
+Flattening unmatched subcell DOM_C2 in circuit CLA4 (1)(1 instance)
+Flattening unmatched subcell DOM_C3 in circuit CLA4 (1)(1 instance)
+Flattening unmatched subcell DOM_C4 in circuit CLA4 (1)(1 instance)
+Flattening unmatched subcell PG_BLOCK in circuit ADDER4 (1)(4 instances)
+Flattening unmatched subcell CLA4 in circuit ADDER4 (1)(1 instance)
+Flattening unmatched subcell XOR_TG in circuit ADDER4 (1)(4 instances)
+Flattening unmatched subcell TSPC_DFF in circuit HALF_LO (1)(14 instances)
+Flattening unmatched subcell INV_X4 in circuit HALF_LO (1)(1 instance)
+Flattening unmatched subcell ADDER4 in circuit HALF_LO (1)(1 instance)
+Flattening unmatched subcell INV in circuit HALF_LO (1)(4 instances)
+Flattening unmatched subcell TSPC_DFF in circuit HALF_HI (1)(13 instances)
+Flattening unmatched subcell INV_X4 in circuit HALF_HI (1)(1 instance)
+Flattening unmatched subcell ADDER4 in circuit HALF_HI (1)(1 instance)
+Flattening unmatched subcell INV in circuit HALF_HI (1)(4 instances)
+Flattening unmatched subcell HALF_LO in circuit TOP_CLA8_BASE (1)(1 instance)
+Flattening unmatched subcell HALF_HI in circuit TOP_CLA8_BASE (1)(1 instance)
+Class top_cla8_base:  Merged 110 devices.
+
+Subcircuit summary:
+Circuit 1: top_cla8_base                   |Circuit 2: TOP_CLA8_BASE                   
+-------------------------------------------|-------------------------------------------
+CMOSN (364)                                |CMOSN (364)                                
+CMOSP (297)                                |CMOSP (297)                                
+Number of devices: 661                     |Number of devices: 661                     
+Number of nets: 375                        |Number of nets: 375                        
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+CMOSP1749 vs. HALF_LO_lo/TSPC_DFF_fc0/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1675 vs. HALF_LO_lo/ADDER4_add/CLA4_cla/DOM_C4_c4/CMOSP_ip:
+ W circuit1: 2.25e-06   circuit2: 4.5e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1503 vs. HALF_LO_lo/TSPC_DFF_fa3/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1124 vs. HALF_HI_hi/TSPC_DFF_fa3/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1476 vs. HALF_LO_lo/TSPC_DFF_fa2/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1097 vs. HALF_HI_hi/TSPC_DFF_fa2/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1436 vs. HALF_LO_lo/TSPC_DFF_fa1/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1057 vs. HALF_HI_hi/TSPC_DFF_fa1/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1396 vs. HALF_LO_lo/TSPC_DFF_fa0/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1017 vs. HALF_HI_hi/TSPC_DFF_fa0/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1463 vs. HALF_LO_lo/TSPC_DFF_fb3/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1084 vs. HALF_HI_hi/TSPC_DFF_fb3/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1423 vs. HALF_LO_lo/TSPC_DFF_fb2/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1044 vs. HALF_HI_hi/TSPC_DFF_fb2/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1383 vs. HALF_LO_lo/TSPC_DFF_fb1/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1004 vs. HALF_HI_hi/TSPC_DFF_fb1/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1762 vs. HALF_LO_lo/TSPC_DFF_fb0/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1370 vs. HALF_HI_hi/TSPC_DFF_fb0/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1606 vs. HALF_LO_lo/INV_X4_clkb/CMOSP_p:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1227 vs. HALF_HI_hi/INV_X4_clkb/CMOSP_p:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1407 vs. HALF_LO_lo/ADDER4_add/PG_BLOCK_pg0/XOR_TGP_xor/CMOSP_buf_p:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSP1028 vs. HALF_HI_hi/ADDER4_add/PG_BLOCK_pg0/XOR_TGP_xor/CMOSP_buf_p:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSP1447 vs. HALF_LO_lo/ADDER4_add/PG_BLOCK_pg1/XOR_TGP_xor/CMOSP_buf_p:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSP1068 vs. HALF_HI_hi/ADDER4_add/PG_BLOCK_pg1/XOR_TGP_xor/CMOSP_buf_p:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSP1487 vs. HALF_LO_lo/ADDER4_add/PG_BLOCK_pg2/XOR_TGP_xor/CMOSP_buf_p:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSP1108 vs. HALF_HI_hi/ADDER4_add/PG_BLOCK_pg2/XOR_TGP_xor/CMOSP_buf_p:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSP1524 vs. HALF_LO_lo/ADDER4_add/PG_BLOCK_pg3/XOR_TGP_xor/CMOSP_buf_p:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSP1145 vs. HALF_HI_hi/ADDER4_add/PG_BLOCK_pg3/XOR_TGP_xor/CMOSP_buf_p:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSP1572 vs. HALF_LO_lo/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSPip2:
+ W circuit1: 9e-07   circuit2: 1.8e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1193 vs. HALF_HI_hi/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSPip2:
+ W circuit1: 9e-07   circuit2: 1.8e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1581 vs. HALF_LO_lo/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSPip3:
+ W circuit1: 9e-07   circuit2: 1.8e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1202 vs. HALF_HI_hi/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSPip3:
+ W circuit1: 9e-07   circuit2: 1.8e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1571 vs. HALF_LO_lo/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSPip4:
+ W circuit1: 9e-07   circuit2: 1.8e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1192 vs. HALF_HI_hi/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSPip4:
+ W circuit1: 9e-07   circuit2: 1.8e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1598 vs. HALF_LO_lo/ADDER4_add/CLA4_cla/DOM_C1_c1/CMOSP_ip:
+ W circuit1: 2.25e-06   circuit2: 4.5e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1219 vs. HALF_HI_hi/ADDER4_add/CLA4_cla/DOM_C1_c1/CMOSP_ip:
+ W circuit1: 2.25e-06   circuit2: 4.5e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1655 vs. HALF_LO_lo/ADDER4_add/CLA4_cla/DOM_C3_c3/CMOSP_ip:
+ W circuit1: 2.25e-06   circuit2: 4.5e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1624 vs. HALF_LO_lo/ADDER4_add/CLA4_cla/DOM_C2_c2/CMOSP_ip:
+ W circuit1: 2.25e-06   circuit2: 4.5e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1276 vs. HALF_HI_hi/ADDER4_add/CLA4_cla/DOM_C3_c3/CMOSP_ip:
+ W circuit1: 2.25e-06   circuit2: 4.5e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1245 vs. HALF_HI_hi/ADDER4_add/CLA4_cla/DOM_C2_c2/CMOSP_ip:
+ W circuit1: 2.25e-06   circuit2: 4.5e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1296 vs. HALF_HI_hi/ADDER4_add/CLA4_cla/DOM_C4_c4/CMOSP_ip:
+ W circuit1: 2.25e-06   circuit2: 4.5e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1730 vs. HALF_LO_lo/TSPC_DFF_fco/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1351 vs. HALF_HI_hi/TSPC_DFF_fco/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1613 vs. HALF_LO_lo/TSPC_DFF_fs0/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1697 vs. HALF_LO_lo/TSPC_DFF_fs3/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1318 vs. HALF_HI_hi/TSPC_DFF_fs3/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1663 vs. HALF_LO_lo/TSPC_DFF_fs2/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1284 vs. HALF_HI_hi/TSPC_DFF_fs2/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1637 vs. HALF_LO_lo/TSPC_DFF_fs1/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1258 vs. HALF_HI_hi/TSPC_DFF_fs1/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSP1234 vs. HALF_HI_hi/TSPC_DFF_fs0/CMOSP10:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1748 vs. HALF_LO_lo/TSPC_DFF_fc0/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1502 vs. HALF_LO_lo/TSPC_DFF_fa3/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1123 vs. HALF_HI_hi/TSPC_DFF_fa3/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1475 vs. HALF_LO_lo/TSPC_DFF_fa2/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1096 vs. HALF_HI_hi/TSPC_DFF_fa2/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1435 vs. HALF_LO_lo/TSPC_DFF_fa1/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1056 vs. HALF_HI_hi/TSPC_DFF_fa1/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1395 vs. HALF_LO_lo/TSPC_DFF_fa0/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1016 vs. HALF_HI_hi/TSPC_DFF_fa0/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1462 vs. HALF_LO_lo/TSPC_DFF_fb3/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1083 vs. HALF_HI_hi/TSPC_DFF_fb3/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1422 vs. HALF_LO_lo/TSPC_DFF_fb2/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1043 vs. HALF_HI_hi/TSPC_DFF_fb2/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1382 vs. HALF_LO_lo/TSPC_DFF_fb1/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1003 vs. HALF_HI_hi/TSPC_DFF_fb1/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1761 vs. HALF_LO_lo/TSPC_DFF_fb0/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1369 vs. HALF_HI_hi/TSPC_DFF_fb0/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1605 vs. HALF_LO_lo/INV_X4_clkb/CMOSN_n:
+ W circuit1: 9e-07   circuit2: 1.8e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1226 vs. HALF_HI_hi/INV_X4_clkb/CMOSN_n:
+ W circuit1: 9e-07   circuit2: 1.8e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1408 vs. HALF_LO_lo/ADDER4_add/PG_BLOCK_pg0/XOR_TGP_xor/CMOSN_buf_n:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSN1029 vs. HALF_HI_hi/ADDER4_add/PG_BLOCK_pg0/XOR_TGP_xor/CMOSN_buf_n:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSN1448 vs. HALF_LO_lo/ADDER4_add/PG_BLOCK_pg1/XOR_TGP_xor/CMOSN_buf_n:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSN1069 vs. HALF_HI_hi/ADDER4_add/PG_BLOCK_pg1/XOR_TGP_xor/CMOSN_buf_n:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSN1488 vs. HALF_LO_lo/ADDER4_add/PG_BLOCK_pg2/XOR_TGP_xor/CMOSN_buf_n:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSN1109 vs. HALF_HI_hi/ADDER4_add/PG_BLOCK_pg2/XOR_TGP_xor/CMOSN_buf_n:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSN1525 vs. HALF_LO_lo/ADDER4_add/PG_BLOCK_pg3/XOR_TGP_xor/CMOSN_buf_n:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSN1146 vs. HALF_HI_hi/ADDER4_add/PG_BLOCK_pg3/XOR_TGP_xor/CMOSN_buf_n:
+ W circuit1: 1.8e-06   circuit2: 5.4e-06   (delta=100%, cutoff=1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+CMOSN1577 vs. HALF_LO_lo/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSNin4:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1198 vs. HALF_HI_hi/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSNin4:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1578 vs. HALF_LO_lo/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSNin3:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1199 vs. HALF_HI_hi/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSNin3:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1574 vs. HALF_LO_lo/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSNin2:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1195 vs. HALF_HI_hi/ADDER4_add/CLA4_cla/GROUP_P_gp/CMOSNin2:
+ W circuit1: 1.8e-06   circuit2: 3.6e-06   (delta=66.7%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1729 vs. HALF_LO_lo/TSPC_DFF_fco/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1350 vs. HALF_HI_hi/TSPC_DFF_fco/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1612 vs. HALF_LO_lo/TSPC_DFF_fs0/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1696 vs. HALF_LO_lo/TSPC_DFF_fs3/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1317 vs. HALF_HI_hi/TSPC_DFF_fs3/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1662 vs. HALF_LO_lo/TSPC_DFF_fs2/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1283 vs. HALF_HI_hi/TSPC_DFF_fs2/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1636 vs. HALF_LO_lo/TSPC_DFF_fs1/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1257 vs. HALF_HI_hi/TSPC_DFF_fs1/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+CMOSN1233 vs. HALF_HI_hi/TSPC_DFF_fs0/CMOSN11:
+ W circuit1: 9e-07   circuit2: 2.7e-06   (delta=100%, cutoff=1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+
+Subcircuit pins:
+Circuit 1: top_cla8_base                   |Circuit 2: TOP_CLA8_BASE                   
+-------------------------------------------|-------------------------------------------
+CLK                                        |CLK                                        
+VDD                                        |VDD                                        
+GND                                        |GND                                        
+C0                                         |C0                                         
+A3                                         |A3                                         
+A7                                         |A7                                         
+A2                                         |A2                                         
+A6                                         |A6                                         
+A1                                         |A1                                         
+A5                                         |A5                                         
+A0                                         |A0                                         
+A4                                         |A4                                         
+B0                                         |B0                                         
+B4                                         |B4                                         
+B3                                         |B3                                         
+B7                                         |B7                                         
+B2                                         |B2                                         
+B6                                         |B6                                         
+B1                                         |B1                                         
+B5                                         |B5                                         
+COUT0                                      |QCOUT0 **Mismatch**                        
+COUT                                       |QCOUT **Mismatch**                         
+Q0                                         |Q0                                         
+Q3                                         |Q3                                         
+Q7                                         |Q7                                         
+Q2                                         |Q2                                         
+Q6                                         |Q6                                         
+Q1                                         |Q1                                         
+Q5                                         |Q5                                         
+Q4                                         |Q4                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes top_cla8_base and TOP_CLA8_BASE are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: top_cla8_base

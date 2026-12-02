@@ -1,0 +1,18 @@
+# run all
+[0 ns] section 1: combinational cla4, named vectors
+[200 ns] section 2: combinational cla4, all 512 cases
+cla4 (combinational): 522 vectors checked, 0 errors
+[1230 ns] section 3: registered cla4_top, named vectors (results 1.5 cycles later)
+[1330 ns] section 3b: registered cla4_top, all 512 cases, shuffled
+cla4_top (registered): 522 vectors checked, 0 errors
+ALL TESTS PASSED
+
+
+# run all
+[0 ns] section 1: combinational simd_adder8, named vectors
+[400 ns] section 2: registered simd8_top, named vectors (results 1.5 cycles later)
+[620 ns] section 3: combinational simd_adder8, all 2^17 inputs x 2 modes
+simd_adder8 (combinational): 262164 vectors checked, 0 errors
+[262764 ns] section 4: registered simd8_top, 5000 random vectors, mode random
+simd8_top (registered): 5023 vectors checked, 0 errors
+ALL TESTS PASSED

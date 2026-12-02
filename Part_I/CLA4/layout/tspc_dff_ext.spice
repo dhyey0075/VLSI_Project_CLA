@@ -1,0 +1,59 @@
+* SPICE3 file created from tspc_dff.ext - technology: scmos
+
+.subckt tspc_dff D CLK Q VDD GND
+M1000 a_17_10# a_2_41# a_10_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1001 VDD a_10_10# a_58_10# VDD CMOSP w=1.8u l=0.18u
++  ad=4.05p pd=15.3u as=0.81p ps=4.5u
+M1002 VDD CLK a_10_10# VDD CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1003 Q a_58_10# GND Gnd CMOSN w=0.9u l=0.18u
++  ad=0.891p pd=4.68u as=1.782p ps=10.26u
+M1004 VDD a_58_10# Q VDD CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1005 a_65_10# a_10_10# a_58_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1006 GND CLK a_17_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 a_33_59# D VDD VDD CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1008 GND a_58_10# Q Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1009 a_2_41# D GND Gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1010 GND CLK a_65_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1011 Q a_58_10# VDD VDD CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1012 a_2_41# CLK a_33_59# VDD CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+C0 Q VDD 0.49fF
+C1 a_58_10# VDD 0.48fF
+C2 a_2_41# VDD 0.31fF
+C3 GND Q 0.35fF
+C4 a_58_10# a_10_10# 0.32fF
+C5 a_2_41# a_10_10# 0.64fF
+C6 a_58_10# GND 0.04fF
+C7 D a_2_41# 0.04fF
+C8 CLK VDD 0.18fF
+C9 GND a_2_41# 0.14fF
+C10 CLK a_10_10# 0.33fF
+C11 CLK D 0.40fF
+C12 CLK GND 0.10fF
+C13 a_58_10# Q 0.18fF
+C14 CLK Q 0.03fF
+C15 CLK a_58_10# 0.34fF
+C16 CLK a_2_41# 0.47fF
+C17 a_10_10# VDD 0.39fF
+C18 D VDD 0.09fF
+C19 D a_10_10# 0.09fF
+C20 GND a_10_10# 0.04fF
+C21 GND Gnd 0.41fF
+C22 Q Gnd 0.09fF
+C23 D Gnd 0.33fF
+C24 CLK Gnd 1.30fF
+C25 VDD Gnd 3.40fF
+C26 a_2_41# Gnd 0.89fF
+C27 a_58_10# Gnd 0.61fF
+C28 a_10_10# Gnd 0.94fF
+.ends

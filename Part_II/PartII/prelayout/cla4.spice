@@ -1,0 +1,14 @@
+.include group_p.spice
+.include dom_c1.spice
+.include dom_c2.spice
+.include dom_c3.spice
+.include dom_c4.spice
+
+* PHI is the eval clock (inverted CLK in the full circuit)
+.subckt CLA4 P0 P1 P2 P3 G0 G1 G2 G3 C0 PHI C1 C2 C3 C4 VDD GND
+x_gp P0 P1 P2 P3 PG1 PG2 PG3 VDD GND GROUP_P
+x_c1 G0 P0 C0 PHI C1 VDD GND DOM_C1
+x_c2 G0 G1 P1 PG1 C0 PHI C2 VDD GND DOM_C2
+x_c3 G0 G1 G2 P1 P2 PG2 C0 PHI C3 VDD GND DOM_C3
+x_c4 G0 G1 G2 G3 P1 P2 P3 PG3 C0 PHI C4 VDD GND DOM_C4
+.ends CLA4

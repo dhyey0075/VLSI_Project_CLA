@@ -1,0 +1,17 @@
+.subckt DOM_C4 G0 G1 G2 G3 P1 P2 P3 PG C0 PHI C VDD GND
+* precharge pmos 2.25u so dyn is fully back at VDD before evaluate starts
+m_foot ft PHI GND GND CMOSN w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+m_pre dyn PHI VDD VDD CMOSP w=2.25u l=0.18u ad=1.125p as=1.125p pd=5.5u ps=5.5u
+m_keep dyn C VDD VDD CMOSP w=0.27u l=0.18u ad=0.135p as=0.135p pd=1.54u ps=1.54u
+m_g3 dyn G3 ft GND CMOSN w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m_p3 dyn P3 x3 GND CMOSN w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m_g2 x3 G2 ft GND CMOSN w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m_p2 x3 P2 x2 GND CMOSN w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m_g1 x2 G1 ft GND CMOSN w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m_p1 x2 P1 x1 GND CMOSN w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m_g0 x1 G0 ft GND CMOSN w=1.8u l=0.18u ad=0.9p as=0.9p pd=4.6u ps=4.6u
+m_c0 dyn C0 y GND CMOSN w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+m_pg y PG ft GND CMOSN w=3.6u l=0.18u ad=1.8p as=1.8p pd=8.2u ps=8.2u
+m_ip C dyn VDD VDD CMOSP w=4.5u l=0.18u ad=2.25p as=2.25p pd=10u ps=10u
+m_in C dyn GND GND CMOSN w=0.45u l=0.18u ad=0.225p as=0.225p pd=1.9u ps=1.9u
+.ends DOM_C4

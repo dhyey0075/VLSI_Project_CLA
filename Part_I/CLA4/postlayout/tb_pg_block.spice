@@ -1,0 +1,29 @@
+* p/g block
+.include TSMC_180nm.txt
+.include pg_block.spice
+
+vsupply VDD GND 1.8
+va A GND pulse(0 1.8 1n 10p 10p 2n 4n)
+vb B GND pulse(0 1.8 2n 10p 10p 4n 8n)
+
+x1 A B P G VDD GND PG_BLOCK
+
+.control
+set hcopypscolor = 1
+* white page, black text and grid, darker trace colours so everything is visible
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = purple
+set color7 = brown
+set xbrushwidth = 2
+tran 1p 10n
+set curplottitle= Dhyey-Bhalala-2025102024-Q5-pg_block-postlayout
+plot v(A) v(B)+2 v(P)+4 v(G)+6
+meas tran tpd_p_rise TRIG v(A) VAL=0.9 RISE=1 TARG v(P) VAL=0.9 RISE=1
+meas tran tpd_g_rise TRIG v(B) VAL=0.9 RISE=1 TARG v(G) VAL=0.9 RISE=1
+.endc
+.end

@@ -1,0 +1,55 @@
+* SPICE3 file created from xor_tg.ext - technology: scmos
+
+.subckt xor_tg A B X VDD GND
+M1000 B a_27_10# a_46_10# VDD CMOSP w=1.35u l=0.18u
++  ad=0.6075p pd=3.6u as=0.729p ps=3.78u
+M1001 a_46_10# a_27_10# a_9_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.81p ps=5.4u
+M1002 a_27_10# A VDD VDD CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=2.43p ps=13.5u
+M1003 X a_46_10# VDD VDD CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1004 a_9_10# B VDD VDD CMOSP w=1.8u l=0.18u
++  ad=1.4175p pd=8.1u as=0p ps=0u
+M1005 B A a_46_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1006 a_46_10# A a_9_10# VDD CMOSP w=1.35u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 a_27_10# A GND Gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=1.215p ps=8.1u
+M1008 X a_46_10# GND Gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1009 a_9_10# B GND Gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 a_46_10# B 0.86fF
+C1 a_9_10# a_27_10# 0.70fF
+C2 X GND 0.14fF
+C3 a_9_10# a_46_10# 0.71fF
+C4 VDD A 0.16fF
+C5 A GND 0.03fF
+C6 a_46_10# a_27_10# 0.25fF
+C7 VDD B 0.10fF
+C8 A B 0.29fF
+C9 a_9_10# VDD 0.60fF
+C10 a_9_10# A 0.37fF
+C11 B GND 0.10fF
+C12 a_46_10# X 0.06fF
+C13 a_9_10# GND 0.25fF
+C14 VDD a_27_10# 0.36fF
+C15 a_9_10# B 0.42fF
+C16 A a_27_10# 0.60fF
+C17 a_46_10# VDD 0.09fF
+C18 a_46_10# A 0.10fF
+C19 a_27_10# GND 0.14fF
+C20 a_46_10# GND 0.04fF
+C21 VDD X 0.29fF
+C22 B a_27_10# 0.54fF
+C23 GND Gnd 0.40fF
+C24 X Gnd 0.17fF
+C25 A Gnd 0.95fF
+C26 B Gnd 0.96fF
+C27 VDD Gnd 3.21fF
+C28 a_27_10# Gnd 0.73fF
+C29 a_9_10# Gnd 0.32fF
+C30 a_46_10# Gnd 0.54fF
+.ends

@@ -1,0 +1,10 @@
+* 8 bit simd adder, two adder4 (cla0 = low nibble, cla1 = high nibble) + gating cell (and)
+* SIMD=0: one 8 bit add, cla0 carry goes into cla1.  SIMD=1: two 4 bit adds, cla1 carry in = 0
+.include adder4.spice
+.include simd_gate_and.spice
+
+.subckt ADDER8_AND A7 A6 A5 A4 A3 A2 A1 A0 B7 B6 B5 B4 B3 B2 B1 B0 C0 SIMD PHI S7 S6 S5 S4 S3 S2 S1 S0 COUT0 COUT VDD GND
+x_cla0 A3 A2 A1 A0 B3 B2 B1 B0 C0 PHI S3 S2 S1 S0 COUT0 VDD GND ADDER4
+x_gate COUT0 SIMD CIN1 VDD GND SIMD_GATE_AND
+x_cla1 A7 A6 A5 A4 B7 B6 B5 B4 CIN1 PHI S7 S6 S5 S4 COUT VDD GND ADDER4
+.ends ADDER8_AND
